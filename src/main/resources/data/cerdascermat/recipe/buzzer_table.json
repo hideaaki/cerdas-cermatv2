@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  " B ",
+  "PPP",
+  "S S"
+ ],
+ "key": {
+  "B": "minecraft:stone_button",
+  "P": "#minecraft:planks",
+  "S": "minecraft:stick"
+ },
+ "result": {
+  "id": "cerdascermat:buzzer_table",
+  "count": 1
+ }
+}

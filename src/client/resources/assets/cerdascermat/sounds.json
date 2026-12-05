@@ -1,0 +1,42 @@
+{
+ "tick": {
+  "sounds": [
+   "cerdascermat:tick"
+  ]
+ },
+ "tick_final": {
+  "sounds": [
+   "cerdascermat:tick_final"
+  ]
+ },
+ "time_up": {
+  "sounds": [
+   "cerdascermat:time_up"
+  ]
+ },
+ "correct": {
+  "sounds": [
+   "cerdascermat:correct"
+  ]
+ },
+ "wrong": {
+  "sounds": [
+   "cerdascermat:wrong"
+  ]
+ },
+ "splat": {
+  "sounds": [
+   "cerdascermat:splat"
+  ]
+ },
+ "throw": {
+  "sounds": [
+   "cerdascermat:throw"
+  ]
+ },
+ "buzz": {
+  "sounds": [
+   "cerdascermat:buzz"
+  ]
+ }
+}

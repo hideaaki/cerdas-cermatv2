@@ -1,0 +1,20 @@
+{
+	"schemaVersion": 1,
+	"id": "cerdascermat",
+	"version": "${version}",
+	"name": "Cerdas Cermat",
+	"description": "Mod kuis cerdas cermat multiplayer: host membuat pertanyaan, peserta menjawab, host menilai.",
+	"authors": [],
+	"license": "All-Rights-Reserved",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["com.example.cerdascermat.CerdasCermatMod"],
+		"client": ["com.example.cerdascermat.client.CerdasCermatClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

@@ -1,0 +1,10 @@
+{
+ "variants": {
+  "powered=false": {
+   "model": "cerdascermat:block/buzzer_table"
+  },
+  "powered=true": {
+   "model": "cerdascermat:block/buzzer_table_on"
+  }
+ }
+}
