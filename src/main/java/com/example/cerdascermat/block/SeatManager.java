@@ -42,9 +42,7 @@ public final class SeatManager {
 		}
 	}
 
-	public static void sit(ServerPlayer player, BlockPos pos, Direction facing) {
-		MinecraftServer server = player.getServer();
-		if (server == null) return;
+		public static void sit(MinecraftServer server, ServerPlayer player, BlockPos pos, Direction facing) {
 		UUID id = player.getUUID();
 
 		if (player.getVehicle() != null) return; // sudah menunggangi sesuatu
