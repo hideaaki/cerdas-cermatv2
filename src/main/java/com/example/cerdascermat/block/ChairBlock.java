@@ -47,8 +47,8 @@ public class ChairBlock extends Block {
 	protected InteractionResult useWithoutItem(BlockState state, Level level, BlockPos pos, Player player,
 			BlockHitResult hitResult) {
 		if (player.isShiftKeyDown()) return InteractionResult.PASS;
-		if (player instanceof ServerPlayer serverPlayer) {
-			SeatManager.sit(serverPlayer, pos, state.getValue(FACING));
+				if (level instanceof ServerLevel serverLevel && player instanceof ServerPlayer serverPlayer) {
+			SeatManager.sit(serverLevel.getServer(), serverPlayer, pos, state.getValue(FACING));
 		}
 		return InteractionResult.SUCCESS;
 	}
